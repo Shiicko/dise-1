@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sabores Maestros</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-container">
+        <a href="#" class="logo">Sabores Maestros</a>
+        <nav class="desktop-nav" aria-label="Menú principal">
+          <ul>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#location">Ubicación</a></li>
+            <li><a href="#gallery">Galería</a></li>
+          </ul>
+        </nav>
+        <button
+          class="mobile-nav-toggle"
+          aria-controls="primary-navigation"
+          aria-expanded="false"
+          aria-label="Abrir menú"
+        >
+          <span class="hamburger"></span>
+        </button>
+        <nav
+          id="primary-navigation"
+          class="mobile-nav"
+          data-visible="false"
+          aria-label="Menú móvil"
+        >
+          <ul>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#location">Ubicación</a></li>
+            <li><a href="#gallery">Galería</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="hero-content">
+          <h1 class="hero-title">Sabores que enamoran</h1>
+          <p class="hero-subtitle">
+            Disfruta la experiencia culinaria definitiva
+          </p>
+          <a href="#menu" class="cta-button">Ver Menú</a>
+        </div>
+      </section>
+
+      <section id="menu" class="section-menu">
+        <h2 class="section-title">Nuestras Creaciones</h2>
+        <div id="products-container" class="menu-grid"></div>
+      </section>
+
+      <section id="location" class="section-location">
+        <div class="container">
+          <h2 class="section-title">Encuéntranos</h2>
+          <div class="location-details">
+            <p>
+              <strong>Dirección:</strong> Avenida Principal 1020, Barrio
+              Gastronómico
+            </p>
+            <p><strong>Ciudad:</strong> Buenos Aires, Argentina</p>
+            <div class="social-icons">
+              <a
+                href="https://wa.me/1234567890"
+                target="_blank"
+                aria-label="WhatsApp"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+              <a
+                href="https://instagram.com/saboresmaestros"
+                target="_blank"
+                aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section-gallery">
+        <h2 class="section-title">Una Mirada a Nuestro Espacio</h2>
+        <div class="gallery-grid">
+          <img
+            src="https://images.unsplash.com/photo-1530799164-fe981d01a118?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Interior moderno del restaurante"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1691508650928-5019db450b2e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDF8fHxlbnwwfHx8fHw%3D"
+            alt="Salón elegante"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1682142882978-c19f975d2407?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDZ8fHxlbnwwfHx8fHw%3D"
+            alt="Barra elegante"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1603055021980-7a6e8abd9bd5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE4fHx8ZW58MHx8fHx8"
+            alt="Mesa con detalles"
+          />
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2025 Joel Elias. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
